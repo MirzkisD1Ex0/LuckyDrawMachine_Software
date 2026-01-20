@@ -8,15 +8,17 @@ public class ReadmeSpawner : IPostprocessBuildWithReport
   private string ReadmeContent =
 
 $@"鸭豚家抽奖程序使用说明
-====================================
+程序生成时间：{DateTime.Now:yyyy-MM-dd HH:mm:ss}
+==================================================
 使用说明：
 1. 按下【空格键】开始滚动名单。
 2. 再次按下【空格键】停止滚动并抽取中奖者。
 3. 点击右上角齿轮后可配置背景图片、音乐及抽奖者名单，资源更替完成后点击刷新图标以更新。
+4. 点击左上角关闭按钮可关闭程序。
+==================================================
 
-程序生成时间：{DateTime.Now:yyyy-MM-dd HH:mm:ss}
-
-手动配置文件所在目录..\LuckyDrawMachine\LuckyDrawMachine_Data\StreamingAssets\
+手动配置文件所在目录：
+..\LuckyDrawMachine\LuckyDrawMachine_Data\StreamingAssets\
 
 NameList.txt
 抽奖参与者名单
@@ -27,8 +29,6 @@ BGI.png
 
 BGM.mp3
 背景音乐
-
-
 
 ScreenSize.txt
 第一行为屏幕宽度

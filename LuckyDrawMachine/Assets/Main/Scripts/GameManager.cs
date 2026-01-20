@@ -18,4 +18,19 @@ public class GameManager : MonoBehaviour
     DrawManager.Instance.Init();
   }
 
+  // ==================================================
+
+  private int quitIndex = 0;
+  public void Quit()
+  {
+    quitIndex++;
+    if (quitIndex >= 2)
+    {
+#if UNITY_EDITOR
+      UnityEditor.EditorApplication.isPlaying = false;
+#else
+      Application.Quit();
+#endif
+    }
+  }
 }
