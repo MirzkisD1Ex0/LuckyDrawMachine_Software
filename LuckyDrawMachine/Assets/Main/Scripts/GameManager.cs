@@ -11,7 +11,7 @@ public class GameManager : MonoBehaviour
 
   public void Init()
   {
-    BackgroundImageManager.Instance.Init();
+    UIManager.Instance.Init();
     SoundManager.Instance.Init();
 
     NameListManager.Instance.Init(); // 必须在DrawManager之前

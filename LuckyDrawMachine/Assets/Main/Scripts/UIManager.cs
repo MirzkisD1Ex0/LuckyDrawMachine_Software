@@ -5,12 +5,15 @@ using ToneTuneToolkit.Common;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class BackgroundImageManager : SingletonMaster<BackgroundImageManager>
+public class UIManager : SingletonMaster<UIManager>
 {
   [SerializeField] private Image imageBGI;
-
   [SerializeField] private Vector2 screenSize;
+  [Space(20)]
+  [SerializeField] private Text textName;
+
   private string screensizePath = Application.streamingAssetsPath + "/ScreenSize.txt";
+  private string namecolorPath = Application.streamingAssetsPath + "/NameColor.txt";
   private string bgiPath = Application.streamingAssetsPath + "/BGI.png";
 
   // ==================================================
@@ -21,6 +24,8 @@ public class BackgroundImageManager : SingletonMaster<BackgroundImageManager>
     imageBGI.sprite = LoadSprite();
     // imageBGI.SetNativeSize();
     imageBGI.rectTransform.sizeDelta = screenSize;
+
+    LoadNameColor();
   }
 
   // ==================================================
@@ -53,5 +58,16 @@ public class BackgroundImageManager : SingletonMaster<BackgroundImageManager>
     }
 
     return null;
+  }
+
+  // ==================================================
+
+  private void LoadNameColor()
+  {
+    if (!File.Exists(namecolorPath)) { return; }
+    string[] lines = File.ReadAllLines(namecolorPath);
+    ColorUtility.TryParseHtmlString(lines[0].Trim(), out Color color);
+    Color32 color32 = new Color32(byte.Parse(lines[0].Trim()), byte.Parse(lines[1].Trim()), byte.Parse(lines[2].Trim()), byte.Parse(lines[3].Trim()));
+    textName.color = color32;
   }
 }

@@ -18,10 +18,6 @@ $@"鸭豚家抽奖程序使用说明
 
 手动配置文件所在目录..\LuckyDrawMachine\LuckyDrawMachine_Data\StreamingAssets\
 
-ScreenSize.txt
-第一行是屏幕宽度
-第二行是屏幕高度
-
 NameList.txt
 抽奖参与者名单
 需要换行分割
@@ -32,7 +28,18 @@ BGI.png
 BGM.mp3
 背景音乐
 
-本程序基于GPLv3协议开源，欢迎访问以下地址获取源代码：";
+
+
+ScreenSize.txt
+第一行为屏幕宽度
+第二行为屏幕高度
+
+NameColor.txt
+用于改变名字的颜色
+从第一行至第四行分别为RGBA，值为0到255
+
+本程序基于GNU GPLv3协议开源，欢迎访问以下地址获取源代码：
+https://github.com/MirzkisD1Ex0/LuckyDrawMachine_Software";
 
   // ==================================================
 
