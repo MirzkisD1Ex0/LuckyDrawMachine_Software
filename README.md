@@ -1,2 +1,2 @@
 # LuckyDrawMachine_Software
-Hapyy lucky draw !!!
+Happy lucky draw !!!
